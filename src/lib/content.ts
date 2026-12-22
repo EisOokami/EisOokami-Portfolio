@@ -31,6 +31,7 @@ export const primaryContact = profile.email
 
 export const nav = [
     { label: "Projects", href: "#projects" },
+    { label: "Experience", href: "#experience" },
     { label: "What I do", href: "#services" },
     { label: "About", href: "#about" },
     { label: "Skills", href: "#skills" },
@@ -106,6 +107,41 @@ export const projects: {
         },
         tags: ["Next.js", "React", "TypeScript", "Leaflet", "Express.js"],
         repo: "https://github.com/EisOokami/InteractiveTravelMap",
+    },
+];
+
+export const experience: {
+    index: string;
+    company: string;
+    location: string;
+    role: string;
+    period: string;
+    highlights: string[];
+    tags: string[];
+}[] = [
+    {
+        index: "01.",
+        company: "Lorem ipsum",
+        location: "Lorem ipsum",
+        role: "Lorem ipsum",
+        period: "",
+        highlights: [
+            "Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis.",
+            "Pulvinar vivamus fringilla lacus nec metus bibendum egestas. Iaculis massa nisl malesuada lacinia integer nunc posuere.",
+        ],
+        tags: [""],
+    },
+    {
+        index: "02.",
+        company: "Lorem ipsum",
+        location: "Lorem ipsum",
+        role: "Lorem ipsum",
+        period: "",
+        highlights: [
+            "Lorem ipsum dolor sit amet consectetur adipiscing elit. Quisque faucibus ex sapien vitae pellentesque sem placerat. In id cursus mi pretium tellus duis convallis.",
+            "Pulvinar vivamus fringilla lacus nec metus bibendum egestas. Iaculis massa nisl malesuada lacinia integer nunc posuere.",
+        ],
+        tags: [""],
     },
 ];
 
