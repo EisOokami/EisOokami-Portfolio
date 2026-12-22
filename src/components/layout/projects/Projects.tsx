@@ -44,45 +44,17 @@ export default function Projects() {
                                     <span
                                         className={`block w-[94%] md:w-[88%] shadow-[0_24px_48px_rgba(0,0,0,0.6)] transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:translate-y-[-3.6%]`}
                                     >
-                                        {project.image ? (
-                                            <Image
-                                                src={project.image.src}
-                                                alt={project.image.alt}
-                                                sizes="(min-width: 1024px) 650px, 88vw"
-                                                className="h-auto w-full rounded"
-                                            />
-                                        ) : (
-                                            <span className="flex aspect-[1.48] w-full flex-col justify-center rounded border border-white/14 bg-black px-[7%] py-3 md:py-4">
-                                                <span className="text-xs tracking-[0.06em] text-white/55 uppercase">
-                                                    Architecture
-                                                </span>
-                                                <span className="mt-3 block divide-y divide-white/10 border-y border-white/10">
-                                                    {project.architecture?.map(
-                                                        ([layer, tech]) => (
-                                                            <span
-                                                                key={layer}
-                                                                className="flex items-baseline justify-between gap-4 py-1.5 md:py-2.5"
-                                                            >
-                                                                <span className="text-sm text-white/55">
-                                                                    {layer}
-                                                                </span>
-                                                                <span className="text-right text-sm tracking-[-0.015em] text-white/80 md:text-base">
-                                                                    {tech}
-                                                                </span>
-                                                            </span>
-                                                        ),
-                                                    )}
-                                                </span>
-                                            </span>
-                                        )}
+                                        <Image
+                                            src={project.image.src}
+                                            alt={project.image.alt}
+                                            sizes="(min-width: 1024px) 650px, 88vw"
+                                            className="h-auto w-full rounded"
+                                        />
                                     </span>
                                 </span>
                             </a>
                             <p className="mt-3 text-sm text-white/55">
-                                {project.category} |{" "}
-                                <span className="whitespace-nowrap">
-                                    {project.period}
-                                </span>
+                                {project.category}
                             </p>
                             <div className="mt-2.5 flex flex-col gap-2.5 md:mt-3 md:flex-row md:items-center md:justify-between md:gap-3">
                                 <h3 className="text-xl font-medium tracking-[-0.02em] lg:text-[22px]">

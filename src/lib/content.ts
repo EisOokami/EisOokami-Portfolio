@@ -57,8 +57,7 @@ export const projects: {
     title: string;
     category: string;
     description: string;
-    period: string;
-    image?: { src: StaticImageData; alt: string };
+    image: { src: StaticImageData; alt: string };
     tags: string[];
     repo: string;
     live?: string;
@@ -69,7 +68,6 @@ export const projects: {
         category: "Project Management / Kanban Application",
         description:
             "A Kanban workspace that keeps boards, tasks, deadlines and reporting in one place, with custom columns, team invites and drag-and-drop. I built the Next.js app and its Express REST API on MariaDB, including Google sign-in, two-factor authentication and a Gemini-powered assistant.",
-        period: "2026",
         image: {
             src: kanbanchikShot,
             alt: "Kanbanchik board",
@@ -89,7 +87,6 @@ export const projects: {
         category: "E-commerce / Web Application",
         description:
             "An electronics store where customers compare product variants, keep a wishlist and pay through Stripe Checkout, while staff run products, orders and coupons from a separate admin panel. I built the Next.js storefront and admin and the Express REST API on PostgreSQL, with roles, permissions and an audit log.",
-        period: "2025",
         image: {
             src: sliwkaShot,
             alt: "Sliwka storefront",
@@ -103,7 +100,6 @@ export const projects: {
         category: "Maps / Interactive Application",
         description:
             "Find places worth visiting on a Leaflet map, save favorites and turn them into a multi-day trip with a driving, cycling or walking route for each day; stops reorder by drag or by keyboard. I built the Next.js app and its Express REST API on MySQL/MariaDB, plus an AI assistant that suggests a better order for the day.",
-        period: "2024",
         image: {
             src: travelMapShot,
             alt: "Interactive Travel Map",
@@ -117,13 +113,13 @@ export const skills = [
     {
         group: "Frontend",
         items: [
-            "JavaScript",
-            "TypeScript",
-            "React",
             "Next.js",
-            "HTML5",
-            "CSS3",
+            "React",
+            "TypeScript",
+            "JavaScript",
             "Tailwind CSS",
+            "CSS3",
+            "HTML5",
         ],
     },
     { group: "Backend", items: ["Node.js", "Express.js", "PHP"] },
